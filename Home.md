@@ -3,6 +3,7 @@ Welcome to the jjwt wiki!
 ## Release Instructions:
 
 1. Run the release build:
+
     ```bash
     mvn clean
     mvn release:clean
