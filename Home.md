@@ -15,11 +15,11 @@ Welcome to the jjwt wiki!
     ```
 2. Log in to the [Sonatype OSS admin console](https://oss.sonatype.org)
 
-3. On the menu on the left, choose 'Staging Repositories' and find `iojsonwebtoken-`### (usually at the bottom of the list).  Check the checkbox for that item.
+3. On the menu on the left, click the `Staging Repositories` link.  On the resulting list, find `iojsonwebtoken-`### (usually at the bottom of the list).  Check the checkbox for that item.
 
-4. Click the 'Close' button at the top of the list.  Add in a quick note (e.g. 'Closing for the 0.5 release') and click 'Confirm.
+4. Click the `Close` button at the top of the list.  Add in a quick note (e.g. 'Closing for the 0.5 release') and click `Confirm`.
 
-5. Wait a minute or so and click the 'Refresh' button at the top of the list.  The 'Release' button should now be enabled.  Click 'Release' and enter in a quick note (e.g. 'Releasing 0.5').  Ensure the `Automatically Drop` option *IS* checked (you want this).  Click 'Confirm'.
+5. Wait a minute or so and click the `Refresh` button at the top of the list.  The `Release` button should now be enabled.  Click `Release` and enter in a quick note (e.g. 'Releasing 0.5').  Ensure the `Automatically Drop` option *IS* checked (you want this).  Click `Confirm`.
 
 6. Logout.
 
