@@ -1,4 +1,4 @@
-ProGaurd exclusions for JJWT & Jackson:
+ProGuard exclusions for JJWT & Jackson:
 
 ```
 -keepnames class com.fasterxml.jackson.databind.** { *; }
