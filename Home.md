@@ -2,9 +2,11 @@ Welcome to the jjwt wiki!
 
 ## Release Instructions:
 
+1. Ensure all references to a `-SNAPSHOT` version in `README.md` have been replaced with the version you are about to release.  e.g. All usages of `0.11.0-SNAPSHOT` should be changed to `0.11.0`.  Commit/push this change.
+
 1. Ensure the correct `~/.m2/settings.xml` are enabled (not using a company private repo) and the `sonatype-oss-release` and `stormpath-signature` profiles are enabled.
 
-2. Run the release build:
+1. Run the release build:
 
     ```bash
     mvn clean
@@ -15,14 +17,14 @@ Welcome to the jjwt wiki!
     # Choose the new development version.  If releasing 0.5, this would be 0.6-SNAPSHOT
     mvn release:perform
     ```
-3. Log in to the [Sonatype OSS admin console](https://oss.sonatype.org)
+1. Log in to the [Sonatype OSS admin console](https://oss.sonatype.org)
 
-4. On the menu on the left, click the `Staging Repositories` link.  On the resulting list, find `iojsonwebtoken-`### (usually at the bottom of the list).  Check the checkbox for that item.
+1. On the menu on the left, click the `Staging Repositories` link.  On the resulting list, find `iojsonwebtoken-`### (usually at the bottom of the list).  Check the checkbox for that item.
 
-5. Click the `Close` button at the top of the list.  Add in a quick note (e.g. 'Closing for the 0.5 release') and click `Confirm`.
+1. Click the `Close` button at the top of the list.  Add in a quick note (e.g. 'Closing for the 0.5 release') and click `Confirm`.
 
-6. Wait a minute or so and click the `Refresh` button at the top of the list.  The `Release` button should now be enabled.  Click `Release` and enter in a quick note (e.g. 'Releasing 0.5').  Ensure the `Automatically Drop` option *IS* checked (you want this).  Click `Confirm`.
+1. Wait a minute or so and click the `Refresh` button at the top of the list.  The `Release` button should now be enabled.  Click `Release` and enter in a quick note (e.g. 'Releasing 0.5').  Ensure the `Automatically Drop` option *IS* checked (you want this).  Click `Confirm`.
 
-7. Logout.
+1. Logout.
 
 That's it!  The release should show up in Maven Central in 15 to 30 minutes.
