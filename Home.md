@@ -2,6 +2,8 @@ Welcome to the jjwt wiki!
 
 ## Release Instructions:
 
+1. Ensure all `@since JJWT_RELEASE_VERSION` references are changed to the version you are about to release.  Commit/push these changes.
+
 1. Ensure all references to a `-SNAPSHOT` version in `README.md` have been replaced with the version you are about to release.  e.g. All usages of `0.11.0-SNAPSHOT` should be changed to `0.11.0`.  Commit/push this change.
 
 1. Ensure the correct `~/.m2/settings.xml` are enabled (not using a company private repo) and the `sonatype-oss-release` and `stormpath-signature` profiles are enabled.
