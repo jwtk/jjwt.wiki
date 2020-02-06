@@ -4,7 +4,7 @@ Welcome to the jjwt wiki!
 
 1. Ensure all `@since JJWT_RELEASE_VERSION` references are changed to the version you are about to release.  Commit/push these changes.
 
-1. Ensure all references to a `-SNAPSHOT` version in `README.md` have been replaced with the version you are about to release.  e.g. All usages of `0.11.0-SNAPSHOT` should be changed to `0.11.0`.  Commit/push this change.
+1. Ensure all version references (dependency declarations, etc) in `README.md` have been replaced with the version you are about to release. Commit/push this change.
 
 1. Ensure the correct `~/.m2/settings.xml` are enabled (not using a company private repo) and the `sonatype-oss-release` and `stormpath-signature` profiles are enabled.
 
@@ -20,7 +20,7 @@ Welcome to the jjwt wiki!
     mvn release:perform
     ```
 
-1. In the branch with the new -SNAPSHOT version, change the root pom.xml `jjwt.previousVersion` property value to equal the version just released.  Commit and push this change.
+1. In the `master` branch (and in the `Maj.min.x` branch if you are cutting a patch release), change the root pom.xml `jjwt.previousVersion` property value to equal the version just released.  Commit and push these changes.
 
 1. Log in to the [Sonatype OSS admin console](https://oss.sonatype.org)
 
