@@ -8,6 +8,13 @@ Welcome to the jjwt wiki!
 
 1. Ensure the correct `~/.m2/settings.xml` are enabled (not using a company private repo) and the `sonatype-oss-release` and `stormpath-signature` profiles are enabled.
 
+1. Ensure `java -version` equals JDK 7
+
+1. Ensure MAVEN_OPTS is set properly:
+    ```bash
+    export MAVEN_OPTS="-Dhttps.protocols=TLSv1.2 -Xmx512m -XX:MaxPermSize=128m"
+    ```
+
 1. Run the release build:
 
     ```bash
