@@ -26,7 +26,7 @@ Welcome to the jjwt wiki!
     # Choose a version number.
     # Choose an SCM release tag.  This should be *just* the version number: 0.5, not jjwt-0.5
     # Choose the new development version.  If releasing 0.5, this would be 0.6-SNAPSHOT
-    mvn release:perform
+    mvn release:perform -Possrh
     ```
 
 1. In the `master` branch (and in the `Maj.min.x` branch if you are cutting a patch release), change the root pom.xml `jjwt.previousVersion` property value to equal the version just released.  Commit and push these changes.
