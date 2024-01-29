@@ -20,7 +20,14 @@ Welcome to the jjwt wiki!
     git rebase -i origin/master # resolve any conflicts and commit
     git push -u origin --force # push to origin
     ```
-    Ensure that the squashed commit builds in CI successfully.  If it does, we can move on to the actual release next.
+
+1. Ensure that the squashed commit builds in CI successfully:
+    ```bash
+    gh workflow run CI --ref "$STAGING_BRANCH_ID"
+    ```
+    Where `STAGING_BRANCH_ID` is the staging branch created above (e.g. `0.11.4-staging`). 
+    
+    If it does, we can move on to the actual release next.
 
 1. Ensure the correct `~/.m2/settings.xml` are enabled (not using a company private repo) and you have **both** the `ossrh` _profile_ 
    **and** `ossrh` _server_ enabled as follows:
