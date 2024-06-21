@@ -11,7 +11,7 @@ Welcome to the jjwt wiki!
 
 1. Ensure all `@since JJWT_RELEASE_VERSION` references are changed to the version you are about to release.  Commit/push these changes to the staging branch.
 
-1. Ensure all version references (dependency declarations, etc) in `README.md` have been replaced with the version you are about to release. Commit/push this change to the staging branch.
+1. Edit the project root `README.adoc` file: at the top of the file, change the `:project-version:` document header attribute value to the version you are about to release (e.g. `0.11.4`). Commit/push this change to the staging branch.
 
 1. Ensure that CHANGELOG.md has a section for the specific release version (e.g. `0.11.4`) that explains why the release was created.  Be careful to ensure a link to the GitHub release as well as a backwards-compatibility section if anything was introduced that was incompatible.  Commit/push this change to the staging branch.
 
