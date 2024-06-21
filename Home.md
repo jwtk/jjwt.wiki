@@ -57,11 +57,16 @@ Welcome to the jjwt wiki!
             <server>
                 <id>ossrh</id>
                 <!--
-                    This is the same username and password you use to login to both 
-                    https://issues.sonatype.org and https://oss.sonatype.org.
+                    This is NOT the username/password you use to login to 
+                    https://oss.sonatype.org.  It is your User Token accessible
+                    by logging in to oss.sonatype.org, clicking your
+                    username in the upper right hand corner, choosing "profile",
+                    then in the resulting view, select the "Summary" drop down 
+                    and choose "User Token", then click the "Access User Token"
+                    button.
                 --> 
-                <username>YOUR_OSSRH_USERNAME</username>
-                <password>YOUR_OSSRH_PASSWORD</password>
+                <username>YOUR_OSSRH_ACCESS_TOKEN_USERNAME</username>
+                <password>YOUR_OSSRH_ACCESS_TOKEN_PASSWORD</password>
             </server>
             <!-- ... any other servers you may have for your own needs ... -->
         </servers>
