@@ -112,13 +112,17 @@ Welcome to the jjwt wiki!
 
 1. In the `master` branch (and in the `Maj.min.x` branch if you are cutting a patch release), change the root pom.xml `jjwt.previousVersion` property value to equal the version just released.  Commit and push these changes.
 
-1. Log in to the [Sonatype OSSRH admin console](https://oss.sonatype.org)
+1. Log in to the [Sonatype Central admin console](https://central.sonatype.com/publishing/deployments)
 
-1. On the menu on the left, click the `Staging Repositories` link.  On the resulting list, find `iojsonwebtoken-`### (usually at the bottom of the list).  Check the checkbox for that item.
+1. Via the user admin dropdown (upper right corner), click `View Deployments`.  On the resulting page, find the recent Deployment Info (should be at the top) and click the `Publish` button.
 
-1. Click the `Close` button at the top of the list.  Add in a quick note (e.g. 'Closing for the 0.5 release') and click `Confirm`.
+1. The resulting view should show a `Publishing` status indicator:
 
-1. Wait a minute or so and click the `Refresh` button at the top of the list.  The `Release` button should now be enabled.  Click `Release` and enter in a quick note (e.g. 'Releasing 0.5').  Ensure the `Automatically Drop` option *IS* checked (you want this).  Click `Confirm`.
+<img width="554" height="127" alt="Pasted_Image_8_14_25__3_51 PM" src="https://github.com/user-attachments/assets/f574d96c-1e52-411e-9892-92897af29d56" />
+
+1. In about 5-10 minutes, clicking the `Refresh` button above should show that the state is `Published`:
+
+<img width="561" height="241" alt="Pasted_Image_8_14_25__3_57 PM" src="https://github.com/user-attachments/assets/51b03eaf-f6b4-43b7-9332-1804f1904d20" />
 
 1. Logout.
 
@@ -133,4 +137,4 @@ Welcome to the jjwt wiki!
 
 1. Publish a Tweet to announce the release.  For example: https://twitter.com/lhazlewood/status/1225170466295271425
 
-That's it!  The release should show up in Maven Central in 15 to 30 minutes.
+That's it!  The release should now be in Maven Central.
