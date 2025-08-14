@@ -118,11 +118,11 @@ Welcome to the jjwt wiki!
 
 1. The resulting view should show a `Publishing` status indicator:
 
-<img width="554" height="127" alt="Pasted_Image_8_14_25__3_51 PM" src="https://github.com/user-attachments/assets/f574d96c-1e52-411e-9892-92897af29d56" />
+    <img width="554" height="127" alt="Pasted_Image_8_14_25__3_51 PM" src="https://github.com/user-attachments/assets/f574d96c-1e52-411e-9892-92897af29d56" />
 
 1. In about 5-10 minutes, clicking the `Refresh` button above should show that the state is `Published`:
 
-<img width="561" height="241" alt="Pasted_Image_8_14_25__3_57 PM" src="https://github.com/user-attachments/assets/51b03eaf-f6b4-43b7-9332-1804f1904d20" />
+    <img width="561" height="241" alt="Pasted_Image_8_14_25__3_57 PM" src="https://github.com/user-attachments/assets/51b03eaf-f6b4-43b7-9332-1804f1904d20" />
 
 1. Logout.
 
